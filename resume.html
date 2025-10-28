@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume — Snehal Salunke</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0e1116;--surface:#12171f;--elev:#161c26;--ink:#e9eef5;--muted:#b7c3d4;--accent:#00c2a8;--rule:#223044;--chip:#0f2730}
+    html,body{padding:0;margin:0;background:var(--bg);color:var(--ink);font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;}
+    .page{max-width:900px;margin:28px auto;padding:24px 24px 64px}
+    .topbar{display:flex;gap:16px;align-items:center;justify-content:space-between;margin-bottom:20px}
+    .brand{display:flex;gap:16px;align-items:center}
+    .avatar{width:72px;height:72px;border-radius:12px;background:#0f2730;display:flex;align-items:center;justify-content:center;font-weight:600;color:var(--accent)}
+    h1{font-size:28px;line-height:1.2;margin:0 0 2px}
+    .role{color:var(--muted);font-weight:400}
+    .actions{display:flex;gap:10px}
+    .btn{border:1px solid var(--rule);padding:8px 12px;border-radius:10px;text-decoration:none;color:var(--ink);background:var(--surface)}
+    .btn:hover{background:var(--elev)}
+    .btn.primary{background:var(--accent);color:#061614;border-color:var(--accent)}
+    .grid{display:grid;grid-template-columns:2fr 1fr;gap:24px}
+    .section{margin-top:22px}
+    .section h2{font-size:16px;margin:0 0 10px;text-transform:uppercase;letter-spacing:.06em}
+    .card{border:1px solid var(--rule);border-radius:14px;padding:16px;background:var(--surface)}
+    .list{display:flex;flex-direction:column;gap:14px}
+    .item h3{margin:0 0 4px;font-size:16px}
+    .meta{color:var(--muted);font-size:12px}
+    .bullets{margin:8px 0 0 18px;padding:0}
+    .bullets li{margin:6px 0}
+    .chips{display:flex;flex-wrap:wrap;gap:8px}
+    .chip{background:var(--chip);border:1px solid var(--rule);padding:6px 10px;border-radius:999px;font-size:12px}
+    .contact a{color:var(--ink);text-decoration:none}
+    hr{border:none;border-top:1px solid var(--rule);margin:14px 0}
+    @media (max-width:860px){.grid{grid-template-columns:1fr}}
+    @media print{
+      .actions, .btn{display:none !important}
+      body{background:#fff;color:#111}
+      .page{margin:0;padding:0}
+      .card{border-color:#ddd;background:#fff;color:#111}
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Snehal Salunke",
+    "jobTitle": "Web Designer & Frontend Developer",
+    "email": "mailto:salunkesnehal555@gmail.com",
+    "url": "",
+    "sameAs": [
+      "https://www.linkedin.com/in/snehal-salunke-a994a9250"
+    ],
+    "knowsAbout": ["UI/UX","Figma","Angular","React","HTML","CSS","JavaScript","Responsive Design"]
+  }
+  </script>
+</head>
+<body>
+  <div class="page">
+    <div class="topbar">
+      <div class="brand">
+        <div class="avatar">SS</div>
+        <div>
+          <h1>Snehal Salunke</h1>
+          <div class="role">Product Design Intern · Frontend Developer</div>
+        </div>
+      </div>
+      <div class="actions">
+        <a class="btn" href="index.html">← Back</a>
+        <button class="btn primary" onclick="window.print()">Download PDF</button>
+      </div>
+    </div>
+
+    <div class="grid">
+      <main>
+        <section class="section">
+          <h2>Objective</h2>
+          <div class="card">
+            <p>Creative and detail‑oriented Product Design Intern skilled in designing and developing user‑centered digital interfaces that align with business goals and emerging AI technologies. Experienced in transforming ideas into engaging, responsive, and intuitive interfaces using Figma, Adobe XD, HTML, CSS, and Angular. Passionate about blending aesthetics with functionality, crafting design systems that enhance usability and elevate brand experience. Seeking to contribute to FlytBase’s AI‑native ecosystem by designing intuitive web dashboards and visual experiences for real‑time drone operations and monitoring.</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Projects</h2>
+          <div class="card list">
+            <div class="item">
+              <h3>Chhatrapati Hotel Supply — Android Application (Live)</h3>
+              <div class="meta">Node.js, Express.js, MongoDB, Docker, REST APIs, React Expo</div>
+              <ul class="bullets">
+                <li>Managed server‑side deployment using Node.js & MongoDB, configured role‑based access.</li>
+                <li>Monitored uptime with Docker logs for deployment and system monitoring.</li>
+                <li>Designed clean ordering flows and responsive layouts with clear hierarchy.</li>
+              </ul>
+            </div>
+            <hr>
+            <div class="item">
+              <h3>Mental Health Toolkit Website — Interactive Web Experience</h3>
+              <div class="meta">Angular, HTML, CSS, TypeScript, Figma</div>
+              <ul class="bullets">
+                <li>Designed and implemented a responsive interface showcasing 3D medicinal plant models.</li>
+                <li>Built plant search, category filtering (Immunity, Skincare, Digestion), and 3D viewing.</li>
+                <li>Applied consistent Ayurvedic palette and typography; added micro‑interactions.</li>
+              </ul>
+            </div>
+            <hr>
+            <div class="item">
+              <h3>Personal Portfolio Website — Designer Profile</h3>
+              <div class="meta">Netlify, GitHub CI, HTML/CSS/JS</div>
+              <ul class="bullets">
+                <li>Minimal, elegant portfolio with strong typographic hierarchy and clear navigation.</li>
+                <li>Deployed on Netlify with GitHub integration for continuous updates.</li>
+                <li>Live: <a href="https://snehals0.github.io/snehal-portfolio/" target="_blank">snehals0.github.io/snehal-portfolio</a></li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Education</h2>
+          <div class="card list">
+            <div class="item">
+              <h3>MCA — Dr. D. Y. Patil Institute, Pune</h3>
+              <div class="meta">SPPU • 8.10 • 07/2024 – Present</div>
+            </div>
+            <hr>
+            <div class="item">
+              <h3>BSc (CS) — Indira College of Commerce and Science, Pune</h3>
+              <div class="meta">SPPU • 7.92 CGPA • 07/2021 – 05/2024</div>
+            </div>
+            <hr>
+            <div class="item">
+              <h3>12th — Bharat English School & Junior College</h3>
+              <div class="meta">HSC • 79.17% • 06/2019 – 05/2021</div>
+            </div>
+            <hr>
+            <div class="item">
+              <h3>10th — Madhyamik Vidyalay Pimple Gurav Pune</h3>
+              <div class="meta">SSC • 79.0% • 03/2019</div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <aside>
+        <section class="section">
+          <h2>Contact</h2>
+          <div class="card contact">
+            <div>Phone: <a href="tel:+919322885402">+91 9322885402</a></div>
+            <div>Email: <a href="mailto:salunkesnehal555@gmail.com">salunkesnehal555@gmail.com</a></div>
+            <div>LinkedIn: <a href="https://www.linkedin.com/in/snehal-salunke-a994a9250" target="_blank">/snehal-salunke-a994a9250</a></div>
+            <div>Portfolio: <a href="https://snehals0.github.io/snehal-portfolio/" target="_blank">snehals0.github.io/snehal-portfolio</a></div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Skills</h2>
+          <div class="card chips">
+            <div class="chip">UI/UX Design</div>
+            <div class="chip">Prototyping</div>
+            <div class="chip">Wireframing</div>
+            <div class="chip">User Flows</div>
+            <div class="chip">Accessibility</div>
+            <div class="chip">Color & Typography</div>
+            <div class="chip">Figma</div>
+            <div class="chip">Adobe XD</div>
+            <div class="chip">Canva</div>
+            <div class="chip">HTML5</div>
+            <div class="chip">CSS3</div>
+            <div class="chip">JavaScript (ES6+)</div>
+            <div class="chip">Angular</div>
+            <div class="chip">Bootstrap</div>
+            <div class="chip">Responsive UI</div>
+            <div class="chip">GitHub</div>
+            <div class="chip">Netlify</div>
+            <div class="chip">VS Code</div>
+            <div class="chip">Trello</div>
+            <div class="chip">Google Fonts</div>
+            <div class="chip">Illustrator (basic)</div>
+            <div class="chip">Photoshop (basic)</div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Tools</h2>
+          <div class="card chips">
+            <div class="chip">Adobe XD</div>
+            <div class="chip">Git</div>
+            <div class="chip">REST APIs</div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Declaration</h2>
+          <div class="card list">
+            <div class="item">
+              <div>I hereby declare that the above-mentioned information is true and correct to the best of my knowledge and belief.</div>
+              <div class="meta">Snehal Salunke — Pune</div>
+            </div>
+          </div>
+        </section>
+      </aside>
+    </div>
+  </div>
+
+</body>
+</html>
+
+

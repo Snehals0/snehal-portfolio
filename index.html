@@ -3,10 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Snehal Salunke | Web Designer</title>
+  <title>Snehal Salunke | Product Design Intern & Frontend Developer</title>
   <link rel="stylesheet" href="style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <script defer src="script.js"></script>
 </head>
 <body>
 
@@ -19,17 +20,18 @@
         <li><a href="#about">About</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#skills">Skills</a></li>
+        <li><a href="resume.html">Resume</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <!-- Hero Section -->
-  <section id="home" class="hero">
+  <section id="home" class="hero reveal">
     <div class="hero-content">
       <h1>Hi, I'm <span>Snehal Salunke</span></h1>
-      <h2>Web Designer & Frontend Developer</h2>
-      <p>I design and build clean, user-focused digital experiences that merge creativity with code.</p>
+      <h2>Product Design Intern · Frontend Developer</h2>
+      <p>Creative, detail‑oriented designer building user‑centered interfaces that align with business goals and emerging AI technologies. Passionate about blending aesthetics with functionality to craft responsive, intuitive, and accessible experiences.</p>
       <div class="hero-buttons">
         <a href="#projects" class="btn-primary">View My Work</a>
         <a href="#contact" class="btn-secondary">Contact Me</a>
@@ -38,107 +40,151 @@
   </section>
 
   <!-- About Section -->
-  <section id="about" class="about">
+  <section id="about" class="about reveal">
     <h2 class="section-title">About Me</h2>
     <p>
-      I'm a passionate Web Designer with a flair for creating visually stunning and user-centric designs.
-      With strong skills in UI/UX and frontend development, I aim to craft seamless digital experiences that
-      tell a story and inspire action. Currently pursuing MCA at Dr. D. Y. Patil Institute, Pune.
+      Product Design Intern focused on transforming ideas into engaging, responsive, and intuitive interfaces using Figma, Adobe XD, HTML, CSS, and Angular. I build design systems that enhance usability and elevate brand experience, with a keen eye for accessibility and micro‑interactions.
+      Currently pursuing MCA at Dr. D. Y. Patil Institute, Pune.
     </p>
   </section>
 
   <!-- Projects Section -->
-  <section id="projects" class="projects">
+  <section id="projects" class="projects reveal">
     <h2 class="section-title">Featured Projects</h2>
     <div class="project-grid">
 
-      <!-- Project 1 -->
-<div class="project-card">
-  <div class="project-info">
-    <h3>Virtual Herbal Garden</h3>
-    <p>
-      An immersive and interactive web platform that digitally showcases India’s rich heritage of 
-      medicinal plants used in Ayurveda. The Virtual Herbal Garden allows users to explore, learn, 
-      and visualize various herbs through stunning visuals, category filters, and integrated 3D models.
-    </p>
-    <ul class="project-points">
-      <li>
-        Designed a nature-inspired, minimalistic UI with calming green tones and earthy gradients 
-        to reflect Ayurvedic harmony and authenticity.
-      </li>
-      <li>
-        Developed intuitive navigation for exploring plants by category such as 
-        <strong>Immunity, Skincare, and Digestion</strong>, with smooth scrolling and responsive grids.
-      </li>
-      <li>
-        Integrated <strong>3D model viewers</strong> directly into the plant details page, enabling 
-        users to interact with each plant in a lifelike, rotational view without leaving the site.
-      </li>
-      <li>
-        Built in <strong>Angular</strong> for modular scalability and used dynamic components for 
-        plant cards, search functionality, and filtering options.
-      </li>
-      <li>
-        Focused on <strong>user engagement</strong> by implementing micro-animations, interactive hover effects, 
-        and real-time visual transitions using CSS and TypeScript.
-      </li>
-      <li>
-        Designed all layouts and user journeys in <strong>Figma</strong> — from wireframes to high-fidelity prototypes 
-        — ensuring seamless alignment between design and frontend development.
-      </li>
-    </ul>
-    
-  </div>
-</div>
+      <!-- Project 1: Chhatrapati Hotel Supply -->
+      <div class="project-card reveal">
+        <div class="project-inner">
+          <div class="project-header">
+            <h3>Chhatrapati Hotel Supply — Android Application (Live)</h3>
+            <div class="project-tags">
+              <span class="tag">Node.js</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">Docker</span>
+              <span class="tag">REST</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <p>Designed and contributed to an end‑to‑end supply management experience, with emphasis on usability, visual hierarchy, and reliable operations.</p>
+            <ul class="project-points">
+              <li>Managed server‑side deployment with Node.js & MongoDB; configured role‑based access.</li>
+              <li>Monitored uptime with Docker logs, mirroring CNC admin duties for deployment & monitoring.</li>
+              <li>Crafted clean product browsing and ordering flows with responsive layout and clear IA.</li>
+              <li><strong>Tech:</strong> Node.js, Express.js, MongoDB, Docker, REST APIs, React Expo</li>
+            </ul>
+            <div class="project-actions">
+              <a class="btn-secondary action" href="#" aria-label="Case study">Case Study</a>
+              <a class="btn-primary action" href="#" aria-label="View live">Live</a>
+            </div>
+          </div>
+        </div>
+      </div>
 
+      <!-- Project 2: Mental Health Toolkit Website -->
+      <div class="project-card reveal">
+        <div class="project-inner">
+          <div class="project-header">
+            <h3>Mental Health Toolkit Website — Interactive Web Experience</h3>
+            <div class="project-tags">
+              <span class="tag">Angular</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Accessibility</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <p>Designed and implemented a visually rich, responsive interface showcasing 3D medicinal plant models with smooth interactions and accessibility.</p>
+            <ul class="project-points">
+              <li>Built intuitive flows for plant search, category filtering (Immunity, Skincare, Digestion), and 3D viewing.</li>
+              <li>Applied consistent Ayurvedic palette and typography for readability and theme alignment.</li>
+              <li>Delivered Figma mockups/prototypes and responsive behavior across devices.</li>
+              <li>Added micro‑interactions and animations to enhance engagement.</li>
+              <li><strong>Tech:</strong> Angular, HTML, CSS, TypeScript, Figma</li>
+            </ul>
+            <div class="project-actions">
+              <a class="btn-secondary action" href="#" aria-label="Case study">Case Study</a>
+              <a class="btn" href="#" aria-label="GitHub">GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
 
-      <!-- Project 2 -->
-      <div class="project-card">
-  <div class="project-info">
-    <h3>Chhatrapati Hotel Supply</h3>
-    <p>
-      A modern, responsive platform designed for a hotel supply management system.
-      Created an intuitive interface for restaurant and hotel owners to browse, order, 
-      and manage products seamlessly. Focused on clean visual hierarchy, 
-      optimized product layout, and user-friendly navigation to simplify business operations.
-    </p>
-    <ul class="project-points">
-      <li>Designed an elegant dashboard UI for product management and order tracking.</li>
-      <li>Used consistent color palette and typography to reflect a professional brand tone.</li>
-      <li>Ensured full mobile responsiveness for cross-device accessibility.</li>
-      <li>Integrated frontend with live backend APIs using Angular and REST.</li>
-    </ul>
-  </div>
-</div>
+      <!-- Project 3: Personal Portfolio -->
+      <div class="project-card reveal">
+        <div class="project-inner">
+          <div class="project-header">
+            <h3>Personal Portfolio Website — Designer Profile</h3>
+            <div class="project-tags">
+              <span class="tag">UI/UX</span>
+              <span class="tag">Netlify</span>
+              <span class="tag">GitHub</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <p>Minimal, elegant portfolio showcasing UI/UX and front‑end projects with clear navigation and strong typographic hierarchy.</p>
+            <ul class="project-points">
+              <li>Focused on storytelling, crisp typography, and effortless navigation.</li>
+              <li>Deployed on Netlify with GitHub integration for continuous updates.</li>
+              <li><a href="https://snehals0.github.io/snehal-portfolio/" target="_blank">Visit Live Portfolio</a></li>
+            </ul>
+            <div class="project-actions">
+              <a class="btn-primary action" href="https://snehals0.github.io/snehal-portfolio/" target="_blank" rel="noopener">Live</a>
+            </div>
+          </div>
+        </div>
+      </div>
 
     </div>
   </section>
 
   <!-- Skills Section -->
-  <section id="skills" class="skills">
+  <section id="skills" class="skills reveal">
     <h2 class="section-title">Skills</h2>
-    <div class="skills-list">
-      <div class="skill">Figma</div>
-      <div class="skill">Adobe XD</div>
-      <div class="skill">HTML5</div>
-      <div class="skill">CSS3</div>
-      <div class="skill">JavaScript</div>
-      <div class="skill">React</div>
-      <div class="skill">Angular</div>
-      <div class="skill">Responsive Design</div>
-      <div class="skill">UI/UX Prototyping</div>
+    <div class="skills-meters">
+      <div class="meter" data-label="UI/UX Design" data-percent="88">
+        <div class="ring"><div class="center"><span class="percent">88%</span></div></div>
+        <div class="label">UI/UX Design</div>
+      </div>
+      <div class="meter" data-label="Figma" data-percent="90">
+        <div class="ring"><div class="center"><span class="percent">90%</span></div></div>
+        <div class="label">Figma</div>
+      </div>
+      <div class="meter" data-label="Adobe XD" data-percent="75">
+        <div class="ring"><div class="center"><span class="percent">75%</span></div></div>
+        <div class="label">Adobe XD</div>
+      </div>
+      <div class="meter" data-label="HTML5" data-percent="85">
+        <div class="ring"><div class="center"><span class="percent">85%</span></div></div>
+        <div class="label">HTML5</div>
+      </div>
+      <div class="meter" data-label="CSS3" data-percent="84">
+        <div class="ring"><div class="center"><span class="percent">84%</span></div></div>
+        <div class="label">CSS3</div>
+      </div>
+      <div class="meter" data-label="JavaScript" data-percent="72">
+        <div class="ring"><div class="center"><span class="percent">72%</span></div></div>
+        <div class="label">JavaScript (ES6+)</div>
+      </div>
+      <div class="meter" data-label="Angular" data-percent="70">
+        <div class="ring"><div class="center"><span class="percent">70%</span></div></div>
+        <div class="label">Angular</div>
+      </div>
+      <div class="meter" data-label="Responsive UI" data-percent="90">
+        <div class="ring"><div class="center"><span class="percent">90%</span></div></div>
+        <div class="label">Responsive UI</div>
+      </div>
     </div>
   </section>
 
   <!-- Contact Section -->
-  <section id="contact" class="contact">
+  <section id="contact" class="contact reveal">
     <h2 class="section-title">Contact Me</h2>
     <p>Let's create something beautiful together 🌿</p>
     <div class="contact-links">
+      <a href="tel:+919322885402">📞 +91 9322885402</a>
       <a href="mailto:salunkesnehal555@gmail.com">📧 Email</a>
       <a href="https://www.linkedin.com/in/snehal-salunke-a994a9250" target="_blank">💼 LinkedIn</a>
-      
-      <a href="#">🎨 Behance</a>
+      <a href="https://snehals0.github.io/snehal-portfolio/" target="_blank">🌐 Portfolio</a>
     </div>
   </section>
 
